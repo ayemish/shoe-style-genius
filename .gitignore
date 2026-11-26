@@ -22,3 +22,7 @@ dist-ssr
 *.sln
 *.sw?
 config.bat
+
+# local secrets
+.env
+.env.local
